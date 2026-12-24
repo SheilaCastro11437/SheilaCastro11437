@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hello, I'm SheilaCastro11437 🪐
 
-<!--
-**SheilaCastro11437/SheilaCastro11437** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Curious developer, occasional writer. Data engineer.
 
-Here are some ideas to get you started:
+**Tech I use:** Rust & WebAssembly, Python & pandas, PHP, C, TypeScript & Next.js, Kotlin & Android, Lua
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Off-screen:** Loves rock climbing. Happiest with a coffee and a blank page.
+
+**Interests:** CSS and Python
+
+**Who am I:** Data engineer · R.
+
+**Fun fact:** I have rewritten this README more than once.
